@@ -701,7 +701,7 @@ static bool _is_local_ipv4(mdns_daemon_t *d, struct in_addr ip)
 		}
 	}
 
-  freeifaddrs(ifa);
+	freeifaddrs(ifa);
 	return false;
 }
 
